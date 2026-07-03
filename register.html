@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register today to join Darbo Gym and start your fitness journey.">
+    <title>Darbo Gym | Register</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="logo">
+            <h1>Darbo <span>Gym</span></h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gallery.html">Gallery & Pricing</a></li>
+                <li><a href="register.html" class="active">Register</a></li>
+                <li><a href="help.html">Help/FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container-simple">
+        <section class="form-section">
+            <h2>Membership Registration</h2>
+            <p style="margin-bottom: 20px;">Fadlan buuxi foomkan hoose si aad ugu biirto Darbo Gym. Hubi in macluumaadkaagu sax yahay.</p>
+            
+            <!-- Form Start -->
+            <form action="#" method="POST" class="gym-form">
+                
+                <!-- Fieldset 1: Personal Info -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    
+                    <div class="form-group">
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" required placeholder="Gali magacaaga oo buuxa">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required placeholder="tusaale@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Gali lambarkaaga telifoonka">
+                    </div>
+
+                    <div class="form-group-inline">
+                        <label class="label-inline">Gender:</label>
+                        <input type="radio" id="male" name="gender" value="male" checked>
+                        <label for="male" style="margin-right: 10px;">Male</label>
+                        
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div>
+                </fieldset>
+
+                <!-- Fieldset 2: Membership Details -->
+                <fieldset>
+                    <legend>Membership Details</legend>
+                    
+                    <div class="form-group">
+                        <label for="plan">Choose your Plan:</label>
+                        <select id="plan" name="plan">
+                            <option value="basic">Basic Plan - $15/Month</option>
+                            <option value="standard">Standard Plan - $25/Month</option>
+                            <option value="vip">VIP Premium - $50/Month</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="comments">Health Goals or Comments:</label>
+                        <textarea id="comments" name="comments" rows="4" placeholder="Maxay tahay yoolkaaga caafimaad ama fariin aad rabto inaad noo reebto?"></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit">Gudbi Codsiga</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Darbo Gym. All Rights Reserved. Designed for University Final Project.</p>
+    </footer>
+
+</body>
+</html>
